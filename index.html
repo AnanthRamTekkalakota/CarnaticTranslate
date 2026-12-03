@@ -6,46 +6,96 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>CarnaticTranslate — From music sheet to editable notation</title>
     <meta name="description" content="Scan or import Carnatic notation, review the AI transcription, edit swaras and sahitya, organize songs, and export a PDF. In development for iPhone and iPad.">
-    <meta name="theme-color" content="#075ac9">
+    <meta name="theme-color" content="#faf6ee" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0c1618" media="(prefers-color-scheme: dark)">
     <meta property="og:type" content="website">
     <meta property="og:title" content="CarnaticTranslate — Keep the music. Refine the notation.">
     <meta property="og:description" content="From a paper sheet to notation you can review, edit, save and share. In development for iPhone and iPad.">
     <meta property="og:url" content="https://ananthramtekkalakota.github.io/CarnaticTranslate/">
-    <meta property="og:image" content="https://ananthramtekkalakota.github.io/CarnaticTranslate/assets/brand/app-icon-c6e57dd5.png">
+    <meta property="og:image" content="https://ananthramtekkalakota.github.io/CarnaticTranslate/assets/brand/app-icon-light-197a88b3.png">
     <meta property="og:image:alt" content="CarnaticTranslate app icon">
-    <meta property="og:image:width" content="1024">
-    <meta property="og:image:height" content="1024">
+    <meta property="og:image:width" content="1254">
+    <meta property="og:image:height" content="1254">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://ananthramtekkalakota.github.io/CarnaticTranslate/">
-    <link rel="stylesheet" href="./site-21fbc75da924.css">
+    <link rel="stylesheet" href="./site-4c0c35565b47.css">
     <link rel="preload" href="./assets/fonts/carnatic-preview-telugu.woff" as="font" type="font/woff" crossorigin>
     <script src="./transliteration.js" defer></script>
-    <link rel="icon" href="./assets/brand/app-icon-c6e57dd5.png" type="image/png">
-    <link rel="apple-touch-icon" href="./assets/brand/app-icon-c6e57dd5.png">
+    <script src="./feature-tour.js" defer></script>
+    <link rel="icon" href="./assets/brand/app-icon-light-197a88b3.png" type="image/png">
+    <link rel="icon" href="./assets/brand/app-icon-dark-b8a5d34c.png" type="image/png" media="(prefers-color-scheme: dark)">
+    <link rel="apple-touch-icon" href="./assets/brand/app-icon-light-197a88b3.png">
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <div class="wrap">
-      <nav class="site-nav" aria-label="Main navigation"><a class="brand" href="./" aria-current="page"><img class="brand-mark" src="./assets/brand/app-icon-c6e57dd5.png" width="34" height="34" alt="" aria-hidden="true">CarnaticTranslate</a>
-        <div class="nav-links"><a href="#workflow">How it works</a><a href="./roadmap.html">Releases</a><a href="./privacy.html">Privacy</a><a href="./terms.html">Terms</a><a href="#support">Support</a>
+      <nav class="site-nav" aria-label="Main navigation"><a class="brand" href="./" aria-current="page"><picture class="brand-icon"><source media="(prefers-color-scheme: dark)" srcset="./assets/brand/app-icon-dark-b8a5d34c.png"><img class="brand-mark" src="./assets/brand/app-icon-light-197a88b3.png" width="34" height="34" alt="" aria-hidden="true"></picture>CarnaticTranslate</a>
+        <div class="nav-links"><a href="#workflow">How it works</a><a href="#releases">Releases</a><a href="./privacy.html">Privacy</a><a href="./terms.html">Terms</a><a href="#support">Support</a>
         </div>
       </nav>
       <main id="main" tabindex="-1">
         <header class="hero">
-          <div>
-            <p class="eyebrow">In development · iPhone &amp; iPad · Ages 13+</p>
+          <div class="hero-copy">
+            <p class="eyebrow">Carnatic notation for iPhone and iPad</p>
             <h1>Keep the music.<br><em>Refine the notation.</em></h1>
-            <p class="lede">Bring your Carnatic music sheets into an editable library. Scan or import a page, review the AI transcription, and make the notation your own.</p>
-            <div class="actions"><span class="launch-status">Coming soon</span><a href="#workflow">Explore the workflow <span aria-hidden="true">↘</span></a>
-            </div>
-            <p class="muted small">For musicians, students and teachers.</p>
+            <p class="lede">Turn a Carnatic music sheet into editable notation. Review the transcription, correct the swaras and sahitya, and save a copy for your next practice.</p>
+            <p class="launch-status">Coming soon</p>
           </div>
-          <figure class="hero-art"><img class="phone" src="./assets/screenshots/02-single-song-result.jpg" width="1206" height="2622" alt="Single-song scan result with song details, sections and a Save button" fetchpriority="high">
-            <figcaption>Review the transcription before saving.</figcaption>
+          <figure class="hero-art">
+            <div class="device">
+              <img src="./assets/screenshots/04-edit-notation.jpg" width="1206" height="2622" alt="Vanajakshi in the notation editor, with editable swara and sahitya cells for the Pallavi and Muktayi Swara" fetchpriority="high">
+            </div>
           </figure>
         </header>
-        <div class="motif"><span class="notation" aria-hidden="true">S R G M &nbsp; | &nbsp; P D N Ṡ</span><span class="muted small">From the page in your hands to the next practice.</span>
-        </div>
+        <section class="section workflow-section" id="workflow" aria-labelledby="workflow-title">
+          <div class="section-head">
+            <h2 id="workflow-title">From sheet to song.</h2>
+          </div>
+          <div class="tour" data-tour>
+            <div class="tour-stage" aria-hidden="true" hidden>
+              <div class="device tour-device" data-tour-screen></div>
+            </div>
+            <ol class="tour-steps" role="list">
+              <li class="tour-step" data-tour-step>
+                <div class="tour-copy">
+                  <h3>Import your pages.</h3>
+                  <p>Scan a sheet with the camera or choose photos and PDFs you already have. When you transcribe, the selected pages are sent for cloud AI processing.</p>
+                  <a href="./scan.mp4">Watch the silent scan demo</a>
+                </div>
+                <figure class="tour-inline device">
+                  <img src="./assets/screenshots/01-scan-import.jpg" width="1206" height="2622" loading="lazy" decoding="async" alt="Scan tab with options to choose a file, open the photo library, or scan a document">
+                </figure>
+              </li>
+              <li class="tour-step" data-tour-step>
+                <div class="tour-copy">
+                  <h3>Review each song.</h3>
+                  <p>Check the transcription against your source. If an import contains several songs, review the detected page ranges and save each song with the pages that belong to it.</p>
+                </div>
+                <figure class="tour-inline device">
+                  <img src="./assets/screenshots/03-review-songs.jpg" width="1206" height="2622" loading="lazy" decoding="async" alt="Two detected songs with page ranges and a separate Save button for each song">
+                </figure>
+              </li>
+              <li class="tour-step" data-tour-step>
+                <div class="tour-copy">
+                  <h3>Edit the notation.</h3>
+                  <p>Correct swaras and sahitya cell by cell. Add notation marks and refine the song’s sections, ragam, and talam.</p>
+                </div>
+                <figure class="tour-inline device">
+                  <img src="./assets/screenshots/04-edit-notation.jpg" width="1206" height="2622" loading="lazy" decoding="async" alt="Editable swara and sahitya cells grouped into sections">
+                </figure>
+              </li>
+              <li class="tour-step" data-tour-step>
+                <div class="tour-copy">
+                  <h3>Save and share.</h3>
+                  <p>Keep the notation with its source pages. Share a PDF for printing or an editable .carnatic file that can be opened in the app.</p>
+                </div>
+                <figure class="tour-inline device">
+                  <img src="./document.png" width="1179" height="2556" loading="lazy" decoding="async" alt="Saved song on iPhone with the completed sheet visible in the document preview">
+                </figure>
+              </li>
+            </ol>
+          </div>
+        </section>
         <section class="section" id="try-transliteration" aria-labelledby="transliteration-title">
           <div class="transliteration-panel">
             <div>
@@ -104,82 +154,6 @@
             </div>
           </div>
         </section>
-        <section class="section" id="workflow" aria-labelledby="workflow-title">
-          <div class="section-head">
-            <p class="eyebrow">The workflow</p>
-            <h2 id="workflow-title">A starting point for your next rendition.</h2>
-            <p class="lede">Let AI help with transcription. Keep your musical judgment at the center.</p>
-          </div>
-          <ol class="workflow">
-            <li>
-              <h3>Bring in your pages</h3>
-              <p>Use the camera, choose photos, or import images and multi-page PDFs. Selected pages are sent for cloud AI processing when you transcribe.</p>
-            </li>
-            <li>
-              <h3>Review and organize</h3>
-              <p>Check the notation against your source. For a scan containing several songs, review the detected groups, adjust their page ranges, merge or split, and save songs separately.</p>
-            </li>
-            <li>
-              <h3>Make it useful</h3>
-              <p>Correct cells, refine the song’s details, and save the document with its source pages. Export a PDF for sharing or printing, or a .carnatic file to reopen in the app.</p>
-            </li>
-          </ol>
-        </section>
-        <section class="section" aria-labelledby="features-title">
-          <div class="section-head">
-            <p class="eyebrow">Inside the app</p>
-            <h2 id="features-title">Notation you can work with.</h2>
-            <p class="muted">See the workflow on iPhone and iPad.</p>
-          </div>
-          <div class="feature">
-            <figure class="feature-media"><img class="phone" src="./assets/screenshots/01-scan-import.jpg" width="1206" height="2622" loading="lazy" decoding="async" alt="Scan tab menu with Choose File, Photo Library and Scan Document options">
-              <figcaption><a href="./scan.mp4">Watch the scan demonstration</a> · silent video</figcaption>
-            </figure>
-            <div>
-              <p class="eyebrow">Scan &amp; import</p>
-              <h3>Start with the pages you already have.</h3>
-              <p class="muted">Scan a music sheet with the camera or import photos and multi-page PDFs. An interrupted or failed scan keeps its working state so you can return to it.</p>
-            </div>
-          </div>
-          <div class="feature reverse">
-            <figure class="feature-media"><img class="phone" src="./assets/screenshots/03-review-songs.jpg" width="1206" height="2622" loading="lazy" decoding="async" alt="Multi-song review showing two detected songs with page numbers and separate Save buttons">
-              <figcaption>Review and save songs separately.</figcaption>
-            </figure>
-            <div>
-              <p class="eyebrow">Capture &amp; review</p>
-              <h3>One import. Room for more than one song.</h3>
-              <p class="muted">Work through a multi-page source without turning it into one oversized document. Review the detected song boundaries and keep each song with the pages that belong to it.</p>
-            </div>
-          </div>
-          <div class="feature">
-            <figure class="feature-media"><img class="phone" src="./assets/screenshots/04-edit-notation.jpg" width="1206" height="2622" loading="lazy" decoding="async" alt="Editable swara and sahitya cells grouped into Pallavi and Muktayi Swara sections">
-              <figcaption>Correct swaras, sahitya and sections.</figcaption>
-            </figure>
-            <div>
-              <p class="eyebrow">Edit &amp; transliterate</p>
-              <h3>Your source. Your corrections.</h3>
-              <p class="muted">Edit swaras and sahitya, use notation marks, and refine ragam, talam and section details. Review the result before relying on it.</p>
-              <ul>
-                <li>Copy and paste cells; adjust the structure of a line.
-                </li>
-                <li>Keep your document editable in the app.
-                </li>
-                <li>Transliterate saved Latin notation to Telugu.</li>
-              </ul>
-            </div>
-          </div>
-          <div class="feature reverse">
-            <figure class="feature-media feature-media-tablet"><img class="tablet" src="./assets/screenshots/05-save-export-ipad.jpg" width="2064" height="2752" loading="lazy" decoding="async" alt="Saved notation on iPad with Share as PDF and Share as .carnatic File options">
-              <figcaption>Share a PDF or an editable .carnatic file.</figcaption>
-            </figure>
-            <div>
-              <p class="eyebrow">Save &amp; export</p>
-              <h3>Keep the source close to the song.</h3>
-              <p class="muted">Save notation and associated source-page images on your device. iCloud sync is optional and off by default; enable it to sync documents and source images through your own iCloud account.</p>
-              <p class="muted">Generated PDFs stay in a local cache. Turning sync off leaves existing iCloud copies in place. <a href="./privacy.html#optional-icloud-sync">Read about storage and sync.</a></p>
-            </div>
-          </div>
-        </section>
         <section class="section" aria-labelledby="privacy-title">
           <div class="privacy-panel">
             <div>
@@ -190,7 +164,7 @@
             <div>
               <h3>AI processing, clearly explained.</h3>
               <p>Bundled launch transcription is planned to use Anthropic’s Claude Haiku across Free, Standard and Plus. The service selects the model, and bounded retries stay with the same model.</p>
-              <p class="small muted">This describes the planned public release. Beta-version processing and earlier provider routes are explained in the Privacy Policy.</p><a href="./privacy.html#ai-providers-and-routing">Read provider and retention details <span aria-hidden="true">→</span></a>
+              <p class="small muted">This describes the planned public release. Beta-version processing and earlier provider routes are explained in the Privacy Policy.</p><a href="./privacy.html#ai-providers-and-routing">Read provider and retention details</a>
             </div>
           </div>
         </section>
@@ -222,9 +196,25 @@
           </div>
           <p class="small muted">Confirm the final price in the app before subscribing. Existing users keep their issued scan allowance until the current period ends. Unused pages do not roll over. A paid allowance replaces the Free allowance while active. <a href="./terms.html#plans-page-allowances-and-service-limits">See page accounting and subscription terms.</a></p>
         </section>
-        <section class="section faq" aria-labelledby="questions-title">
-          <p class="eyebrow">Before you begin</p>
-          <h2 id="questions-title">A few practical details.</h2>
+        <section class="section releases" id="releases" aria-labelledby="releases-title">
+          <h2 id="releases-title">Releases</h2>
+          <dl class="release-list">
+            <div>
+              <dt>1.0.1 <span class="release-status">In development</span></dt>
+              <dd>Tamil and Kannada transliteration, original scans alongside the editor, undo and redo, song tags and folders, and scan service alerts in Help.</dd>
+            </div>
+            <div>
+              <dt>1.0.0</dt>
+              <dd>The first version scans Carnatic music sheets, lets you edit swaras and sahitya, switches notation from Latin to Telugu, and exports PDFs or editable song files.</dd>
+            </div>
+          </dl>
+        </section>
+        <section class="section faq" id="faq" aria-labelledby="questions-title">
+          <h2 id="questions-title">Frequently asked questions</h2>
+          <details>
+            <summary>Will CarnaticTranslate be available on Android and Windows?</summary>
+            <p>Android and Windows versions are in development. Neither version has been released yet.</p>
+          </details>
           <details>
             <summary>Can I rely on the transcription as-is?</summary>
             <p>AI can misread notes, lyrics, structure and metadata. Compare the result with your source and correct it before using, sharing or printing it. Page accounting measures a technically usable result, not musical accuracy.</p>
@@ -244,15 +234,14 @@
         </section>
         <section class="section support" id="support" aria-labelledby="support-title">
           <div>
-            <p class="eyebrow">Stay in touch</p>
-            <h2 id="support-title">A question about your next page?</h2>
+            <h2 id="support-title">Questions or feedback?</h2>
             <p class="muted">For launch enquiries, help or feedback, contact Ananth Ram Tekkalakota.</p>
           </div><a class="button" href="mailto:razer323@hotmail.com">Email support</a>
         </section>
       </main>
       <footer class="site-footer">
         <p>Built by Ananth Ram Tekkalakota.</p>
-        <div class="footer-links"><a href="./privacy.html">Privacy Policy</a><a href="./terms.html">Terms of Service</a><a href="mailto:razer323@hotmail.com">Contact</a>
+        <div class="footer-links"><a href="#releases">Releases</a><a href="./privacy.html">Privacy Policy</a><a href="./terms.html">Terms of Service</a><a href="mailto:razer323@hotmail.com">Contact</a>
         </div>
       </footer>
     </div>
